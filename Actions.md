@@ -1,1 +1,1 @@
-CS
+Actions have the same format as [Conditions](https://github.com/gamehunt/CustomNPCs/wiki/Conditions)
