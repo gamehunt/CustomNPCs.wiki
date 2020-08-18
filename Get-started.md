@@ -28,7 +28,7 @@ role: 6
 item_held: 24
 root_node: default_node.yml
 ```
-`name` key is NPC's nick
+`name` is NPC's nick
 
 `role` is NPC's role id
 
