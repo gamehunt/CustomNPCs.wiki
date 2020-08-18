@@ -7,8 +7,8 @@
   - name: SomeArg2
     value: SomeTextValue
 ```
-`token` is condition's name. See full list in **Condition's section**
+`token` is condition's name. See full list in [Conditions List](https://github.com/gamehunt/CustomNPCs/wiki/Conditions-List)
 
-`args` is an array of condition's arguments. Each argument is described with name and value. Each condition has different arguments, information about specific condition's arguments can be found in **Condition's section**
+`args` is an array of condition's arguments. Each argument is described with name and value. Each condition has different arguments, information about specific condition's arguments can be found in [Conditions List](https://github.com/gamehunt/CustomNPCs/wiki/Conditions-List)
 
 Of course, each node can have more than one condition
