@@ -68,4 +68,11 @@ Answers:
 ```
 So, it's all. You can also duplicate this file and edit it if you want.
 
+### 3. Using NPC
+
 To summon your NPC you can write _npc\_load <your file>_ in the Remote Admin and got your NPC in game!
+
+To talk with NPC type _.talk_ in your console when NPC is near
+To answer you'll need to type _.answ <answer number>_
+
+You can read more about in-game usage here
