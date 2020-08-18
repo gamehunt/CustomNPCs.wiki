@@ -50,7 +50,7 @@ conditions: []
 actions: []
 next_nodes: []
 ```
-_decription_ is short description of _player's_ anwer. That's what player talks to NPC
+_decription_ is short description of _player's_ anwer. That's what player talks to NPC. This is useless for root node.
 
 _reply_ is NPC's reply
 
