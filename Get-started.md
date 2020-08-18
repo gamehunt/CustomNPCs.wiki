@@ -75,4 +75,4 @@ To summon your NPC you can write _npc\_load <your file>_ in the Remote Admin and
 To talk with NPC type _.talk_ in your console when NPC is near
 To answer you'll need to type _.answ <answer number>_
 
-You can read more about in-game usage here
+You can read more about in-game usage [here]([In-Game Usage](https://github.com/gamehunt/CustomNPCs/wiki/In-Game-Usage))
