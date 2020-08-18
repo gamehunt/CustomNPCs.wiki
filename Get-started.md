@@ -60,7 +60,7 @@ next_nodes: []
 
 `action` is actions's array of this node. There are many actions, each has it's own arguments,so they are described in separate section
 
-`next_nodes` is player's replies array. If it's empty NPC will end talk. Each element of this array is node's path, relative to the node's directory. For example if we have _next\_nodes: [somenode.yml,somenode1.yml]_ in _default\_node_ player will have something like that in his console:
+`next_nodes` is player's replies array. If it's empty NPC will end talk. Each element of this array is node's path, relative to the node's directory. For example if we have _next\_nodes: [somenode.yml,somenode1.yml]_ in _default\_node_, player will have something like that in his console:
 
 ```
 [NpcName] HELLO THERE
