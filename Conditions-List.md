@@ -4,13 +4,13 @@
 
    `value` - value of artificial health to compare with
 
-   `comparsion_type` - comparsion type
+   `comparsion_type` - [comparsion type](https://github.com/gamehunt/CustomNPCs/wiki/Misc)
 ## HealthCondition
    Arguments:
 
    `value` - value of health to compare with
 
-   `comparsion_type` - comparsion type
+   `comparsion_type` - [comparsion type](https://github.com/gamehunt/CustomNPCs/wiki/Misc)
 ## HasEffectCondition
    Arguments:
 
