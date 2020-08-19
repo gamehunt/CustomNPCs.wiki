@@ -36,3 +36,15 @@
    Arguments:
 
    `permission` - permission which player must have
+
+## RoundTimeCondition
+   Arguments:
+
+   `value` - value of round time to compare with
+
+   `comparsion_type` - [comparsion type](https://github.com/gamehunt/CustomNPCs/wiki/Misc)
+
+## NukeStateCondition
+   Arguments:
+   
+   `state` - nuke state
