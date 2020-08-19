@@ -18,7 +18,7 @@ All files are in .yml format
 
 First of all, we need to create NPC's template file
 
-There is `default_npc.yml` in root directory. This file describes default npc, that got summoned when npc_create command is used without arguments
+There is `default_npc.yml` in root directory. This file describes default npc, that got summoned when `npc_create` command is used without arguments
 
 Here it's contents:
 ```yml
