@@ -17,8 +17,6 @@ RA Commands require `npc.all` permission node
 
 **WARNING! ALL NPCS WILL BE CLEANED ON ROUND END!**
 
-**Also all NPCs are currently immortal. You can remove them only with** `npc_remove` **or** `npc_clean`
-
 ## Console commands
 These commands are used to talk with NPC
 
