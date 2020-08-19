@@ -47,4 +47,4 @@
 ## NukeStateCondition
    Arguments:
    
-   `state` - nuke state
+   `state` - [nuke state](https://github.com/gamehunt/CustomNPCs/wiki/Misc)
