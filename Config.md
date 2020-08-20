@@ -1,0 +1,3 @@
+- `is_enabled`: if `false` plugin is disabled
+- `verbose_output`: if `true` plugin will write more trash to console (for debug purposes)
+- `display_n_p_c_in_player_list`: if `false` NPCs won't show in player list (but still in RA)
