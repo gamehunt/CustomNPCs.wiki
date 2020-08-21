@@ -11,4 +11,4 @@ events:
 ```
 Look [here](https://github.com/gamehunt/CustomNPCs/wiki/Actions) for actions usage
 
-When event fires, all actions will be executed. For event's list look here.
+When event fires, all actions will be executed. For event's list look [here](https://github.com/gamehunt/CustomNPCs/wiki/Events-List).
