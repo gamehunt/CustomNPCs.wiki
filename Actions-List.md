@@ -93,3 +93,42 @@ Arguments: Nope
 ## StartDecontaminationAction
 
 Arguments: Nope
+
+## SwitchGodAction
+
+Arguments: 
+
+`value` - value for godmode on current NPC
+
+## MoveAction
+Makes NPC walking to the specific direction
+
+Arguments:
+
+`direction` - forward, backward, right, left or jump
+
+`duration` - duration of the walk
+
+## RotationAction
+Rotates NPC by specific angles
+
+Arguments:
+
+`absolute` - if true angles are absolute, otherwise relative to current
+
+`x` - x axis angle
+
+`y` - y axis angle
+
+## RoundEndAction
+
+Arguments: Nope
+
+## CassieAction
+
+`message` - CASSIE message
+
+`held` - make hold (?)
+
+`noise` - male noise (?)
+
