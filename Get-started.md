@@ -27,6 +27,8 @@ name: DEFAULT
 role: 6
 item_held: 24
 root_node: default_node.yml
+god_mode: true
+is_exclusive: false
 ```
 `name` is NPC's nick
 
@@ -35,6 +37,10 @@ root_node: default_node.yml
 `item_held` is id of item that npc holds 
 
 `root_node` is file of the root node. **Path is relative to node's directory**
+
+`god_mode` - if true, NPC is immortal
+
+`is_exclusive` - if true, only one player can talk with NPC at a time
 
 You can duplicate this file and edit these parameters as you need
 
