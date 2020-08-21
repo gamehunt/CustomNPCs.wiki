@@ -43,7 +43,7 @@ events: []
 
 `is_exclusive` - if true, only one player can talk with NPC at a time
 
-`events` - events, that attached to NPC
+`events` - [events](https://github.com/gamehunt/CustomNPCs/wiki/Events), that attached to NPC
 
 You can duplicate this file and edit these parameters as you need
 
