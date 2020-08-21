@@ -29,6 +29,7 @@ item_held: 24
 root_node: default_node.yml
 god_mode: true
 is_exclusive: false
+events: []
 ```
 `name` is NPC's nick
 
@@ -41,6 +42,8 @@ is_exclusive: false
 `god_mode` - if true, NPC is immortal
 
 `is_exclusive` - if true, only one player can talk with NPC at a time
+
+`events` - events, that attached to NPC
 
 You can duplicate this file and edit these parameters as you need
 
