@@ -1,4 +1,4 @@
-NPC can walk only by NavigationNodes
+NPC can walk only by NavigationNodes.
 
 You can manage NavNodes with `nav` RA command
 
@@ -9,3 +9,5 @@ You can manage NavNodes with `nav` RA command
 `nav remove <name>` - will remove node with specified name
 
 `nav clean` - will remove all nav nodes
+
+Each NPC has it's own Navigation queue, if it's not empty NPC will walk to the next node in the queue. You can add nodes to navigation queue with NavEnqueueAction
