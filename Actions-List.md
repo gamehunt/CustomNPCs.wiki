@@ -142,6 +142,10 @@ Arguments:
 
 ## NavEnqueueAction
 
+[Navigation HowTO](https://github.com/gamehunt/CustomNPCs/wiki/Navigation)
+
+Adds node to NPC's navigation queue
+
 Arguments:
 
 `node` - node to add
@@ -149,6 +153,8 @@ Arguments:
 `force` - if true, NPC will ignore navigation queue and will go to this node directly
 
 ## NavClearAction
+
+[Navigation HowTO](https://github.com/gamehunt/CustomNPCs/wiki/Navigation)
 
 Clears NPC navigation queue
 
