@@ -4,4 +4,6 @@
 4. [Conditions-List](https://github.com/gamehunt/CustomNPCs/wiki/Conditions-List)
 5. [Actions](https://github.com/gamehunt/CustomNPCs/wiki/Actions)
 6. [Actions-List](https://github.com/gamehunt/CustomNPCs/wiki/Actions-List)
-7. [Misc](https://github.com/gamehunt/CustomNPCs/wiki/Misc)
+7. [Events](https://github.com/gamehunt/CustomNPCs/wiki/Events)
+8. [Events-List](https://github.com/gamehunt/CustomNPCs/wiki/Events-List)
+9. [Misc](https://github.com/gamehunt/CustomNPCs/wiki/Misc)
