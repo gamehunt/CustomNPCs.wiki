@@ -170,6 +170,8 @@ Arguments:
 
 ## FireEventAction
 
+Arguments:
+
 `event_name` - calls actions from event with token `event_name` (It can be custom)
 
 ## ShootAction
