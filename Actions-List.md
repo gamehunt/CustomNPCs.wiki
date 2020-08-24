@@ -126,9 +126,57 @@ Arguments: Nope
 
 ## CassieAction
 
+Arguments:
+
 `message` - CASSIE message
 
 `held` - make hold (?)
 
 `noise` - male noise (?)
+
+## DropItemAction
+
+Arguments:
+
+`item_type` - item, that NPC will drop
+
+## NavEnqueueAction
+
+Arguments:
+
+`node` - node to add
+
+`force` - if true, NPC will ignore navigation queue and will go to this node directly
+
+## NavClearAction
+
+Clears NPC navigation queue
+
+Arguments: Nope
+
+## FollowAction
+
+Makes NPC follow player
+
+Arguments: Nope
+
+## StopFollowAction
+
+Makes NPC stop to follow player
+
+Arguments:
+
+`room` - if not `none`, NPC will stop to follow only in the specified room
+
+## FireEventAction
+
+`event_name` - calls actions from event with token `event_name` (It can be custom)
+
+## ShootAction
+
+Makes NPC shooting in the player
+
+`hitbox` - hitbox type
+
+`amount` - amount of shots
 
