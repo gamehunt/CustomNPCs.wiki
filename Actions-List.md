@@ -188,3 +188,17 @@ Makes NPC shooting in the player
 
 `amount` - amount of shots
 
+## GoToAction
+
+Makes NPC going to the specified room. **WARNING! Navigation system is shit. NPCs can;t go in another zone and they dont know about stairs.**
+
+`room` - room
+
+## ControlDoorAction
+
+Allows NPC to control the doors
+
+`door` - door
+
+`type` - `lock`,`ulock`,`open`,`close` or `destroy` - Action to do 
+
