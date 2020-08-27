@@ -188,7 +188,7 @@ Makes NPC shooting in the player
 
 `amount` - amount of shots
 
-## GoToAction
+## GoToRoomAction
 
 Makes NPC going to the specified room. **WARNING! Navigation system is shit. NPCs can;t go in another zone and they dont know about stairs.**
 
