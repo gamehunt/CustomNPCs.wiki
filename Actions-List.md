@@ -4,7 +4,7 @@ Arguments:
 
 `text` - broadcast's text
 
-`global` - if true, broadcast is sent to all players
+`global` - if true, broadcast will be sent to all players
 
 ## DieAction
 
