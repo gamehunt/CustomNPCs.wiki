@@ -12,3 +12,4 @@
 10. [AI](https://github.com/gamehunt/CustomNPCs/wiki/AI)
 11. [Navigation](https://github.com/gamehunt/CustomNPCs/wiki/Navigation)
 12. [Misc](https://github.com/gamehunt/CustomNPCs/wiki/Misc)
+13. [NPC Mappings](https://github.com/gamehunt/CustomNPCs/wiki/NPC-Mappings)
