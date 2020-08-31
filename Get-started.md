@@ -30,6 +30,8 @@ root_node: default_node.yml
 god_mode: true
 is_exclusive: false
 events: []
+ai_enabled: false
+ai: []
 ```
 `name` is NPC's nick
 
@@ -44,6 +46,10 @@ events: []
 `is_exclusive` - if true, only one player can talk with NPC at a time
 
 `events` - [events](https://github.com/gamehunt/CustomNPCs/wiki/Events), that attached to NPC
+
+`ai_enabled` - if `true` NPC will use AI system
+
+`ai` - [AI queue](https://github.com/gamehunt/CustomNPCs/wiki/AI) of NPC
 
 You can duplicate this file and edit these parameters as you need
 
