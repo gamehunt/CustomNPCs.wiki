@@ -9,5 +9,6 @@
 7. [Actions-List](https://github.com/gamehunt/CustomNPCs/wiki/Actions-List)
 8. [Events](https://github.com/gamehunt/CustomNPCs/wiki/Events)
 9. [Events-List](https://github.com/gamehunt/CustomNPCs/wiki/Events-List)
-10. [Navigation](https://github.com/gamehunt/CustomNPCs/wiki/Navigation)
-11. [Misc](https://github.com/gamehunt/CustomNPCs/wiki/Misc)
+10. [AI](https://github.com/gamehunt/CustomNPCs/wiki/AI)
+11. [Navigation](https://github.com/gamehunt/CustomNPCs/wiki/Navigation)
+12. [Misc](https://github.com/gamehunt/CustomNPCs/wiki/Misc)
