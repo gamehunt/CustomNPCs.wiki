@@ -18,5 +18,13 @@ Fires when warhead started
 
 Fires when any team respawning. Subevents: `NPCNTFRespawnEvent` and `NPCCIRespawnEvent`, they are called after main event when specified team respawned.
 
+## NPCHurtEvent
+
+Fires when NPC hurt
+
+## NPCOnCreatedEvent
+
+Fires when NNPC created
+
 ##
 You can also create ur own events with FireEventAction
