@@ -17,7 +17,7 @@ RA Commands require `npc.all` permission node
 
 ` npc sav_mappings <file>` - save all npc's positions in the file
 
-` npc load_mappings <file>` - loads all npc`s positions in the file
+` npc load_mappings <file>` - loads all npc`s positions from the file
 
 **WARNING! ALL NPCS WILL BE CLEANED ON ROUND END!**
 **USE MAPPINGS UF U WANT MAKE THEM PERSISTENT**
