@@ -6,3 +6,5 @@ AI system consists of `AI Targets`, they must be written in `ai` array (right un
 
 Target's syntax is similar to [Actions](https://github.com/gamehunt/CustomNPCs/wiki/Actions) and [Conditions](https://github.com/gamehunt/CustomNPCs/wiki/Conditions) syntax
 
+
+All AI Targets can be found [here](https://github.com/gamehunt/CustomNPCs/wiki/AI-Targets)
