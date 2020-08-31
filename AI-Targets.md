@@ -22,6 +22,8 @@ Arguments:
 
 ## AIShootTarget
 
-Shoots to specified `Player target` (works only if NPC helds weapon) *Currently NPCs shoot with 100% precision and do only headshots. It'll be configurable soon*
+Shoots to specified `Player target` (works only if NPC helds weapon) 
+
+**Currently NPCs shoot with 100% precision and do only headshots. It'll be configurable soon**
 
 
