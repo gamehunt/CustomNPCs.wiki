@@ -15,8 +15,12 @@ RA Commands require `npc.all` permission node
 
 ` npc save <id> <file>` - saves NPC with specified _id_ to file
 
-**WARNING! ALL NPCS WILL BE CLEANED ON ROUND END!**
+` npc sav_mappings <file>` - save all npc's positions in the file
 
+` npc load_mappings <file>` - loads all npc`s positions in the file
+
+**WARNING! ALL NPCS WILL BE CLEANED ON ROUND END!**
+**USE MAPPINGS UF U WANT MAKE THEM PERSISTENT**
 ## Console commands
 These commands are used to talk with NPC
 
