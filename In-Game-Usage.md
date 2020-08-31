@@ -24,3 +24,6 @@ These commands are used to talk with NPC
 
 `.answ <answer>` or `.answer <answer>` - sends answer to NPC
 
+`.end` - ends talk
+
+`.lansw` or `.lsa` - gets available answers
