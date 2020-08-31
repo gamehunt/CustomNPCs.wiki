@@ -202,3 +202,8 @@ Allows NPC to control the doors
 
 `type` - `lock`,`ulock`,`open`,`close` or `destroy` - Action to do 
 
+## ToggleAIAction
+
+Arguments: 
+
+`value` - value for ai_enabled on current NPC
