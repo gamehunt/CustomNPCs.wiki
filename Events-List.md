@@ -24,7 +24,7 @@ Fires when NPC hurt
 
 ## NPCOnCreatedEvent
 
-Fires when NNPC created
+Fires when NPC created
 
 ##
 You can also create ur own events with FireEventAction
