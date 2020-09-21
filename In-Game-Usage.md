@@ -3,7 +3,7 @@
 ## Remote Admin commands
 RA Commands require `npc.all` permission node
 
-` npc create [nick = (EMPTY)] [role = 1(DClass)] [item_held = -1 (None)] [root_node = default_node.yml] `- Creates NPC. Arguments have the same meaning as in npc .yml file (See [Get Started](https://github.com/gamehunt/CustomNPCs/wiki/Get-started))
+` npc create [nick = (EMPTY)] [role = 1(DClass)] [item_held = -1 (None)] [root_node = default_node.yml] `- Creates NPC. Arguments have the same meaning as in npc .yml file (See [Get Started](https://github.com/gamehunt/CustomNPCs/wiki/Get-started)) **This command is obsolete, I'll rework it later**
 
 ` npc clean ` - Kills all NPCs
 
