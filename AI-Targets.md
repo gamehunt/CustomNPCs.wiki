@@ -32,7 +32,7 @@ Shoots to specified `Player target` (works only if NPC has a weapon in the inven
 
 **Currently NPCs shoot with 100% precision and do only headshots. It'll be configurable soon**
 
-## AIFindTarget
+## AIFindItemTarget
 
 Find and pick up item
 
