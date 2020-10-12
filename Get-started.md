@@ -24,8 +24,10 @@ Here it's contents:
 ```yml
 ---
 name: DEFAULT
-role: 6
-item_held: 24
+role: Scientist
+health: -1
+scale: [1, 1, 1]
+item_held: GunLogicer
 root_node: default_node.yml
 god_mode: true
 is_exclusive: false
@@ -35,9 +37,13 @@ ai: []
 ```
 `name` is NPC's nick
 
-`role` is NPC's role id
+`role` is NPC's role
 
-`item_held` is id of item that npc holds 
+`health` is NPC's health (-1 for default)
+
+`scale` is x, y and z scale of NPC
+
+`item_held` is an item that npc holds 
 
 `root_node` is file of the root node. **Path is relative to node's directory**
 
@@ -92,5 +98,7 @@ To summon your NPC you can write `npc load <your file>` in the Remote Admin and 
 To talk with NPC type `.talk` in your console when NPC is near
 
 To answer you'll need to type `.answ <answer number>`
+
+Also u can get answer list from NPC with `.lansw` or `.lsa`
 
 You can read more about in-game usage [here](https://github.com/gamehunt/CustomNPCs/wiki/In-Game-Usage)
