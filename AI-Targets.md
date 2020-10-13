@@ -10,6 +10,8 @@ Arguments:
 
 `role_blacklist` - comma-separated disallowed role names Ex.: `Tutorial,Spectator`
 
+`allow_self_select` - if true, NPC can target itself
+
 `filter` - if it equals to `scp939`, search will ignore silent players
 
 ## AIFollowTarget
