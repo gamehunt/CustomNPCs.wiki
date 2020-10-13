@@ -190,7 +190,7 @@ Makes NPC shooting in the player
 
 ## GoToRoomAction
 
-Makes NPC going to the specified room. **WARNING! Navigation system is shit. NPCs can;t go in another zone and they dont know about stairs.**
+Makes NPC going to the specified room.
 
 `room` - room
 
