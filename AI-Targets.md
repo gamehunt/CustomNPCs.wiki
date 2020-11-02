@@ -30,9 +30,13 @@ Arguments:
 
 ## AIShootTarget
 
-Shoots to specified `Player target` (works only if NPC has a weapon in the inventory) 
+`accuracy` - 0-100 - NPC's accuracy
 
-**Currently NPCs shoot with 100% precision and do only headshots. It'll be configurable soon**
+`hitboxes` - `hitbox:percent` format, specifies how often NPC will hit each hitbox
+
+`firerate` - firerate multiplier (higher = lower firerate)
+
+`damage` - damage (0 or less for default weapon's damage)
 
 ## AIFindItemTarget
 
