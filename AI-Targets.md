@@ -30,7 +30,11 @@ Arguments:
 
 ## AIShootTarget
 
-`accuracy` - 0-100 - NPC's accuracy
+Tells NPC to attack target
+
+Arguments:
+
+`accuracy` - 0-100 - NPC's accuracy when shooting
 
 `hitboxes` - `hitbox:percent` format, specifies how often NPC will hit each hitbox
 
