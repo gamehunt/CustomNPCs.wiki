@@ -12,7 +12,7 @@ Arguments:
 
 `allow_self_select` - if true, NPC can target itself
 
-`filter` - if it equals to `scp939`, search will ignore silent players. `common` is for human-like vision.
+`filter` - if it equals to `scp939`, search will ignore silent players. `common` is for human-like vision. `scp096` for SCP-096 target-based search.
 
 ## AIFollowTarget
 
