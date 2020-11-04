@@ -27,6 +27,7 @@ name: DEFAULT
 role: Scientist
 health: -1
 scale: [1, 1, 1]
+inventory: [GunLogicer, KeycardO5]
 item_held: GunLogicer
 root_node: default_node.yml
 god_mode: true
@@ -42,6 +43,8 @@ ai: []
 `health` is NPC's health (-1 for default)
 
 `scale` is x, y and z scale of NPC
+
+`inventory` is a npc inventory
 
 `item_held` is an item that npc holds 
 
