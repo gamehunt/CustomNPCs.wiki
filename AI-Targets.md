@@ -12,7 +12,7 @@ Arguments:
 
 `allow_self_select` - if true, NPC can target itself
 
-`filter` - if it equals to `scp939`, search will ignore silent players
+`filter` - if it equals to `scp939`, search will ignore silent players. `common` is for human-like vision.
 
 ## AIFollowTarget
 
@@ -46,6 +46,6 @@ Arguments:
 
 Find and pick up item
 
-`range` - search range
+`smart` - if true, NPC will search, for example, better keycard than it has.
 
 `type` - `keycard` for keycards, `weapon` for weapons, anything else for any
