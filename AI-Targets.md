@@ -46,6 +46,38 @@ Arguments:
 
 Find and pick up item
 
+Arguments:
+
 `smart` - if true, NPC will search, for example, better keycard than it has.
 
 `type` - `keycard` for keycards, `weapon` for weapons, anything else for any
+
+## AIConditionalJump
+
+Skips next targets based on `conditions`
+
+Arguments:
+
+`offset` - how many targets should we skip
+
+`conditions` - space-separated condition string Ex: "!has_weapon !has_keycard"
+
+Available conditions:
+
+`has_player_target`
+
+`has_room_target`
+
+`has_item_target`
+
+`has_follow_target`
+
+`has_nav_queue`
+
+`has_weapon`
+
+`has_keycard`
+
+If condition has `!` prefix, it's result will be inverted. For example: `!has_weapon` means `if no weapon in NPC's inventory`
+
+
