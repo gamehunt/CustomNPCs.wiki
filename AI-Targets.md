@@ -18,6 +18,16 @@ Arguments:
 
 Follows selected `Player target`
 
+Arguments:
+
+`target_lost_behaviour` - has three valid values:
+
+`STOP` - NPC will stop if target lost
+
+`TELEPORT` - NPC will teleport to target
+
+`SEARCH` - NPC will try to find target (Navigates NPC to the latest known target's room, experimental and untested feature)
+
 ## AINavigateToRoom
 
 Navigates NPC to specified room
