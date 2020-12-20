@@ -14,6 +14,10 @@ Arguments:
 
 `filter` - if it equals to `scp939`, search will ignore silent players. `common` is for human-like vision. `scp096` for SCP-096 target-based search.
 
+`target_godmode` - if true, NPC can target godmoded players
+
+`target_npc` - if true, NPC can target other NPC
+
 ## AIFollowTarget
 
 Follows selected `Player target`
@@ -38,7 +42,7 @@ Arguments:
 
 `safe` - if `true`, NPC will try to avoid LCZ after round time exceeds 10 minutes
 
-## AIShootTarget
+## AIAttackTarget
 
 Tells NPC to attack target
 
@@ -51,6 +55,8 @@ Arguments:
 `firerate` - firerate multiplier (higher = lower firerate)
 
 `damage` - damage (0 or less for default weapon's damage)
+
+`use_ammo` - if true, NPC will reload it's weapon
 
 ## AIFindItemTarget
 
