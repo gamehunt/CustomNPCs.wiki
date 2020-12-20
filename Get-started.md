@@ -32,6 +32,8 @@ item_held: GunLogicer
 root_node: default_node.yml
 god_mode: true
 is_exclusive: false
+affect_summary: false
+process_scp_logic: false
 events: []
 ai_enabled: false
 ai: []
@@ -53,6 +55,10 @@ ai: []
 `god_mode` - if true, NPC is immortal
 
 `is_exclusive` - if true, only one player can talk with NPC at a time
+
+`affect_summaries` - if true, NPC will affect round summaries (For example, round won't end if SCP NPC alive with Class D player)
+
+`process_scp_logic` - if true, NPC will emulate SCP logic (Reviving as SCP-049, Enraging as SCP-096, Clipping through doors as SCP-106 e.t.c)
 
 `events` - [events](https://github.com/gamehunt/CustomNPCs/wiki/Events), that attached to NPC
 
